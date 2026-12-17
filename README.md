@@ -11,3 +11,7 @@ pi install git:github.com/uael/pi-wait-guard
 ```
 
 It needs a tool that runs a command in the background and wakes the session at its end, such as `bg_run` of `pi-rex-adapter`. A sleep inside such a background command is allowed.
+
+## Use
+
+Nothing to call. A refused call tells the model why and what to run instead. A shorter pause, such as before a retry, passes.
