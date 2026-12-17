@@ -1,0 +1,28 @@
+{
+  "name": "pi-wait-guard",
+  "version": "0.1.0",
+  "description": "Refuses a sleep of 5 seconds or more in a bash call of Pi, also from codemode: a wait and a later check cost a round trip that rereads the whole context, while bg_run wakes the session for free.",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "codemode",
+    "guard",
+    "tokens"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uael/pi-wait-guard.git"
+  },
+  "type": "module",
+  "author": "Abel Lucas",
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}

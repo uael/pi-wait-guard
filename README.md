@@ -1,0 +1,13 @@
+# pi-wait-guard
+
+Keeps [Pi](https://pi.dev) from waiting in the foreground.
+
+An agent that waits for a build, CI or another agent often sleeps in a `bash` call, checks, and starts again. Each check is one more model request, and each request rereads the whole context, often hundreds of thousands of tokens. This extension refuses each `bash` call that sleeps 5 seconds or more, also from a codemode script, and tells the model to run the long work with `bg_run`, which wakes the session when it ends.
+
+## Install
+
+```sh
+pi install git:github.com/uael/pi-wait-guard
+```
+
+It needs a tool that runs a command in the background and wakes the session at its end, such as `bg_run` of `pi-rex-adapter`. A sleep inside such a background command is allowed.
