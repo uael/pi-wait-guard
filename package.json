@@ -1,7 +1,7 @@
 {
   "name": "pi-wait-guard",
-  "version": "0.1.0",
-  "description": "Refuses a sleep of 5 seconds or more in a bash call of Pi, also from codemode: a wait and a later check cost a round trip that rereads the whole context, while bg_run wakes the session for free.",
+  "version": "0.1.1",
+  "description": "Refuses a sleep of 10 seconds or more in a bash call of Pi, also from codemode: a wait and a later check cost a round trip that rereads the whole context, while bg_run wakes the session for free.",
   "keywords": [
     "pi-package",
     "pi",

@@ -2,7 +2,7 @@
 
 Keeps [Pi](https://pi.dev) from waiting in the foreground.
 
-An agent that waits for a build, CI or another agent often sleeps in a `bash` call, checks, and starts again. Each check is one more model request, and each request rereads the whole context, often hundreds of thousands of tokens. This extension refuses each `bash` call that sleeps 5 seconds or more, also from a codemode script, and tells the model to run the long work with `bg_run`, which wakes the session when it ends.
+An agent that waits for a build, CI or another agent often sleeps in a `bash` call, checks, and starts again. Each check is one more model request, and each request rereads the whole context, often hundreds of thousands of tokens. This extension refuses each `bash` call that sleeps 10 seconds or more, also from a codemode script, and tells the model to run the long work with `bg_run`, which wakes the session when it ends.
 
 ## Install
 
