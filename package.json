@@ -1,14 +1,15 @@
 {
   "name": "pi-wait-guard",
-  "version": "0.1.1",
-  "description": "Refuses a sleep of 10 seconds or more in a bash call of Pi, also from codemode: a wait and a later check cost a round trip that rereads the whole context, while bg_run wakes the session for free.",
+  "version": "0.2.0",
+  "description": "Keeps a bash call of Pi from holding the session: refuses a sleep of 10 seconds or more, also from codemode, and stops a command after 120 seconds by default and 600 at most.",
   "keywords": [
     "pi-package",
     "pi",
     "pi-extension",
     "codemode",
     "guard",
-    "tokens"
+    "tokens",
+    "timeout"
   ],
   "license": "Apache-2.0",
   "repository": {
